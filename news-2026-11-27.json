@@ -1,0 +1,1462 @@
+{
+  "day": "2026-11-27",
+  "title": "Friday 27 November 2026",
+  "credit": {
+    "handle": "tarekujjaman",
+    "imageUrl": "https://make.fun/api/submissions/01a21e71-a3e6-77c5-ac9b-ab6909ac4548/artifact.webp?phase=dev\u0026v=c46b270f2cae2f48v1",
+    "bountyUrl": "https://make.fun/bounty/news-image-20261127",
+    "bountySlug": "news-image-20261127",
+    "entryCount": 10288,
+    "entryTitle": "Friday 27 November 2026: the world in one page",
+    "profileUrl": "https://make.fun/u/tarekujjaman",
+    "submissionId": "01a21e71-a3e6-77c5-ac9b-ab6909ac4548",
+    "winRateMicro": 991614
+  },
+  "kicker": "NZ coalition loses its majority in final count · Wall St caps best week in 19 months · Iran says Hormuz tanker hit mines",
+  "schema": "news-edition/1",
+  "status": "provisional",
+  "regions": [
+    {
+      "id": "europe",
+      "count": 8
+    },
+    {
+      "id": "middle-east",
+      "count": 4
+    },
+    {
+      "id": "asia",
+      "count": 4
+    },
+    {
+      "id": "africa",
+      "count": 1
+    },
+    {
+      "id": "americas",
+      "count": 6
+    },
+    {
+      "id": "oceania",
+      "count": 4
+    }
+  ],
+  "stories": [
+    {
+      "n": 1,
+      "geo": {
+        "lat": -41.2866,
+        "lon": 174.7756
+      },
+      "slug": "nz-coalition-falls-one-seat-short-in-final-count",
+      "tier": "lead",
+      "check": {
+        "at": "2026-11-27T20:19:51.509Z",
+        "of": "799780840788f36d",
+        "verdict": "pass"
+      },
+      "links": [
+        {
+          "url": "https://www.lbc.co.uk/article/new-zealands-ruling-coalition-falls-one-seat-short-of-majority-in-final-election-5HjdncZ_2/",
+          "via": "bing",
+          "title": "New Zealand's ruling coalition falls one seat short of majority in final election count",
+          "domain": "lbc.co.uk",
+          "outlet": "LBC",
+          "publishedAt": "2026-11-26T19:00:00.000Z"
+        },
+        {
+          "url": "https://www.channelnewsasia.com/world/new-zealand-ruling-coalition-majority-elections-6586571",
+          "via": "bing",
+          "title": "New Zealand’s ruling coalition falls just short of majority in final election count",
+          "domain": "channelnewsasia.com",
+          "outlet": "Channel NewsAsia",
+          "publishedAt": "2026-11-27T03:08:55.000Z"
+        },
+        {
+          "org": "reuters",
+          "url": "https://www.dailymaverick.co.za/article/2026-11-27-new-zealands-ruling-coalition-falls-short-of-majority-in-election-final-count/",
+          "via": "bing",
+          "title": "New Zealand’s ruling coalition falls short of majority in election final count",
+          "domain": "dailymaverick.co.za",
+          "mirror": "https://www.msn.com/en-za/news/other/new-zealand-s-ruling-coalition-falls-short-of-majority-in-election-final-count/ar-AA2ikGE6",
+          "outlet": "Daily Maverick",
+          "publishedAt": "2026-11-26T20:44:00.000Z"
+        }
+      ],
+      "place": "WELLINGTON",
+      "region": "oceania",
+      "outlets": [
+        "Electoral Commission",
+        "ABC",
+        "Reuters"
+      ],
+      "section": "ELECTION",
+      "summary": "Special votes leave National, ACT and NZ First on 65 of 130 seats; the Opportunity Party's 7 MPs now hold the balance.",
+      "headline": "NZ coalition falls one seat short in final count",
+      "publishedAt": "2026-11-27T20:15:56.051Z",
+      "illustration": {
+        "alt": "NZ coalition falls one seat short in final count",
+        "width": 1200,
+        "credit": "LBC",
+        "height": 675,
+        "sha256": "a6222e0688af5f63ac0e7b216a2d7db89a6b0a76e747b3db93e0a270c4f6db3f",
+        "source": "article"
+      }
+    },
+    {
+      "n": 2,
+      "geo": {
+        "lat": 40.7128,
+        "lon": -74.006
+      },
+      "slug": "wall-st-rally-caps-its-best-week-in-19-months",
+      "tier": "lead",
+      "tldr": {
+        "hook": "S\u0026P 500 gains 1.60% to 7,297.49 as Wall St ends its best week in 19 months.",
+        "basis": "sources",
+        "points": [
+          "Nasdaq rose 2.31% in the half-day session.",
+          "Tech stocks led the rebound from a correction."
+        ]
+      },
+      "links": [
+        {
+          "url": "https://news.google.com/search?q=Wall%20St%20rally%20caps%20its%20best%20week%20in%2019%20months",
+          "via": "search",
+          "domain": "news.google.com",
+          "outlet": "News search"
+        }
+      ],
+      "place": "NEW YORK",
+      "region": "americas",
+      "outlets": [
+        "NYSE close",
+        "CNBC",
+        "Quartz"
+      ],
+      "section": "MARKETS",
+      "summary": "S\u0026P 500 +1.60% to 7,297.49, Nasdaq +2.31% in a half-day session; tech led a rebound from a correction.",
+      "headline": "Wall St rally caps its best week in 19 months",
+      "publishedAt": "2026-11-27T20:15:56.051Z",
+      "illustration": {
+        "alt": "Wall St rally caps its best week in 19 months",
+        "width": 1200,
+        "height": 800,
+        "sha256": "37c5d32582c056cd1cf63c1e32967dd9a27322fdbf14621504cfa54d270bd114",
+        "source": "generated"
+      }
+    },
+    {
+      "n": 3,
+      "geo": {
+        "lat": 26.5667,
+        "lon": 56.25
+      },
+      "slug": "iran-says-a-tanker-hit-its-mines-in-hormuz",
+      "tier": "lead",
+      "tldr": {
+        "hook": "IRGC says a tanker exploded after hitting a mine on an unauthorized route in Hormuz.",
+        "basis": "article",
+        "points": [
+          "IRGC said the tanker tried to pass north of Ghanem Island, outside authorized lanes.",
+          "Another tanker travelling with it was forced to turn around, the IRGC said.",
+          "Claims not independently verified; US disabled a vessel trying to run the blockade."
+        ]
+      },
+      "check": {
+        "at": "2026-11-27T20:42:14.932Z",
+        "of": "fff2805f1b8908c5",
+        "verdict": "pass"
+      },
+      "links": [
+        {
+          "url": "https://www.ibtimes.com/oil-prices-fall-tanker-mine-strike-claims-oman-3810223",
+          "via": "bing",
+          "title": "Iran Claims Two Tankers Hit Mines In Strait Of Hormuz. But Oil Traders Are More Worried About Too Much Crude.",
+          "domain": "ibtimes.com",
+          "mirror": "https://finance.yahoo.com/energy/articles/iran-claims-two-tankers-hit-121327019.html",
+          "outlet": "International Business Times",
+          "publishedAt": "2026-11-26T04:14:00.000Z"
+        },
+        {
+          "org": "reuters",
+          "url": "https://www.jpost.com/middle-east/iran-news/article-916328",
+          "via": "bing",
+          "title": "Oil tanker hits naval mine while attempting to transit Strait of Hormuz, IRGC says",
+          "domain": "jpost.com",
+          "mirror": "https://www.msn.com/en-us/news/other/oil-tanker-hits-naval-mine-while-attempting-to-transit-strait-of-hormuz-irgc-says/ar-AA2imFDL",
+          "outlet": "The Jerusalem Post",
+          "publishedAt": "2026-11-27T07:30:44.000Z"
+        }
+      ],
+      "place": "STRAIT OF HORMUZ",
+      "region": "middle-east",
+      "outlets": [
+        "IRGC statement",
+        "AP",
+        "The Hill"
+      ],
+      "section": "IRAN WAR",
+      "summary": "IRGC navy: a ship on an 'unauthorised' route exploded and burned. Not independently confirmed; US blockade goes on.",
+      "headline": "Iran says a tanker hit its mines in Hormuz",
+      "publishedAt": "2026-11-27T20:15:56.051Z",
+      "illustration": {
+        "alt": "Iran says a tanker hit its mines in Hormuz",
+        "width": 1200,
+        "credit": "Yahoo Finance",
+        "height": 800,
+        "sha256": "0fb5bdd2654172f3d034d95ded5357747e0aff41e5d54c215c399bd21036dc26",
+        "source": "article"
+      }
+    },
+    {
+      "n": 4,
+      "geo": {
+        "lat": 44.7866,
+        "lon": 20.4489
+      },
+      "slug": "students-pick-chemist-sacir-for-president",
+      "tier": "card",
+      "tldr": {
+        "hook": "Students chose chemist Šaćir as president.",
+        "basis": "sources",
+        "points": [
+          "The vote is set for 27 December.",
+          "Šaćir is an academician and a newcomer to that vote."
+        ]
+      },
+      "links": [
+        {
+          "url": "https://news.google.com/search?q=Students%20pick%20chemist%20%C5%A0a%C4%87ir%20for%20president",
+          "via": "search",
+          "domain": "news.google.com",
+          "outlet": "News search"
+        }
+      ],
+      "place": "BELGRADE",
+      "region": "europe",
+      "outlets": [
+        "Al Jazeera",
+        "Morning Star"
+      ],
+      "section": "POLITICS",
+      "summary": "Academician and newcomer to run in the 27 December vote.",
+      "headline": "Students pick chemist Šaćir for president",
+      "publishedAt": "2026-11-27T20:15:56.051Z",
+      "illustration": {
+        "alt": "Students pick chemist Šaćir for president",
+        "width": 1200,
+        "height": 800,
+        "sha256": "8e4e72e772d49a44583eaaaea20f5ccf1785569fcda081bd1b5e7cd901f53a98",
+        "source": "generated"
+      }
+    },
+    {
+      "n": 5,
+      "geo": {
+        "lat": 35.6762,
+        "lon": 139.6503
+      },
+      "slug": "tokyo-inflation-2-9-nikkei-jumps-2-11",
+      "tier": "card",
+      "tldr": {
+        "hook": "Tokyo core inflation rose 2.9% in November, the fastest in 16 months.",
+        "basis": "article",
+        "points": [
+          "Core CPI rose 2.9% from a year earlier; inflation stayed above the BOJ's 2% target for three months.",
+          "The data will be among factors the BOJ weighs at its meeting ending December 18.",
+          "A majority of Reuters-polled analysts expect the BOJ to raise rates in December."
+        ]
+      },
+      "check": {
+        "at": "2026-11-27T20:51:30.682Z",
+        "of": "4f0db0c1700f71d9",
+        "verdict": "fail"
+      },
+      "links": [
+        {
+          "url": "https://www.reuters.com/markets/asia/core-inflation-japans-capital-accelerates-november-2026-11-26/",
+          "via": "bing",
+          "title": "Core inflation in Tokyo hits 16-month high, bolsters case for BOJ hike",
+          "domain": "reuters.com",
+          "mirror": "https://www.msn.com/en-us/news/other/core-inflation-in-tokyo-hits-16-month-high-bolsters-case-for-boj-hike/ar-AA2ijU5u",
+          "outlet": "Reuters",
+          "publishedAt": "2026-11-27T01:47:00.000Z"
+        }
+      ],
+      "place": "TOKYO",
+      "region": "asia",
+      "outlets": [
+        "Japan Times",
+        "Investing.com"
+      ],
+      "section": "ECONOMY",
+      "summary": "Core prices back to December BOJ hike; index nears 58,712.",
+      "headline": "Tokyo inflation 2.9%; Nikkei jumps 2.11%",
+      "publishedAt": "2026-11-27T20:15:56.051Z",
+      "illustration": {
+        "alt": "Tokyo inflation 2.9%; Nikkei jumps 2.11%",
+        "width": 1200,
+        "height": 800,
+        "sha256": "641fc5a988aec79967bc6fcf2d5b6963d4487218de7820212db224e81b65da39",
+        "source": "generated"
+      }
+    },
+    {
+      "n": 6,
+      "geo": {
+        "lat": -37.8136,
+        "lon": 144.9631
+      },
+      "slug": "north-melbourne-win-a-third-straight-flag",
+      "tier": "card",
+      "tldr": {
+        "hook": "North Melbourne beat Melbourne 44-18 in the rain for a first AFLW three-peat",
+        "basis": "article",
+        "points": [
+          "North Melbourne beat Melbourne 6.8 (44) to 2.6 (18) before 12,659 fans at sold-out Ikon Park",
+          "First team to win three straight AFLW flags; third flag from four grand finals in as many years",
+          "Jasmine Garner won best on ground with 26 disposals; Libby Birch became first five-time AFLW premier"
+        ]
+      },
+      "check": {
+        "at": "2026-11-27T21:11:15.320Z",
+        "of": "8c57b512a17491b5",
+        "verdict": "fail"
+      },
+      "links": [
+        {
+          "url": "https://www.theguardian.com/sport/live/2026/nov/27/north-melbourne-v-melbourne-2026-kangaroos-demons-aflw-grand-final-live",
+          "via": "bing",
+          "title": "North Melbourne defeat Melbourne to win third straight Premiership: 2026 AFLW grand final – live reaction",
+          "domain": "theguardian.com",
+          "outlet": "The Guardian",
+          "publishedAt": "2026-11-26T23:59:00.000Z"
+        },
+        {
+          "url": "https://7news.com.au/sport/aflw/unstoppable-north-melbourne-juggernaut-win-third-straight-aflw-premiership-with-victory-over-melbourne-c-23223730",
+          "via": "bing",
+          "title": "’Unstoppable’ North Melbourne juggernaut win third straight AFLW premiership with victory over Melbourne",
+          "domain": "7news.com.au",
+          "outlet": "7NEWS Australia",
+          "publishedAt": "2026-11-27T13:26:00.000Z"
+        }
+      ],
+      "place": "MELBOURNE",
+      "region": "oceania",
+      "outlets": [
+        "ABC",
+        "AFL"
+      ],
+      "section": "AFLW",
+      "summary": "Beat Melbourne 44–18 in the rain; the first AFLW three-peat.",
+      "headline": "North Melbourne win a third straight flag",
+      "publishedAt": "2026-11-27T20:15:56.051Z",
+      "illustration": {
+        "alt": "North Melbourne win a third straight flag",
+        "width": 1200,
+        "credit": "7NEWS Australia on MSN",
+        "height": 673,
+        "sha256": "6ecfe5fcd3b15e89786dacb18b2e4d5cbddb81aebb1b9b1e4fb95f299699d3a1",
+        "source": "article"
+      }
+    },
+    {
+      "n": 7,
+      "geo": {
+        "lat": 43.2965,
+        "lon": 5.3698
+      },
+      "slug": "fan-violence-uefa-and-police-open-inquiries",
+      "tier": "card",
+      "tldr": {
+        "hook": "Prosecutors opened two inquiries into fan violence at Marseille-Levski Sofia match",
+        "basis": "article",
+        "points": [
+          "Six Bulgarian supporters were taken to hospital; one had a brain haemorrhage and fractured skull",
+          "One inquiry concerns aggravated assault by Marseille supporters; the other incitement to hatred",
+          "UEFA appointed Ethics and Disciplinary Inspectors to investigate the incidents and examine evidence"
+        ]
+      },
+      "check": {
+        "at": "2026-11-27T21:21:08.020Z",
+        "of": "bb7909b20fa7e629",
+        "verdict": "fail"
+      },
+      "links": [
+        {
+          "url": "https://www.channelnewsasia.com/sport/fan-violence-europa-league-matches-prompts-investigations-and-condemnation-6587506",
+          "via": "bing",
+          "title": "Fan violence at Europa League matches prompts investigations and condemnation",
+          "domain": "channelnewsasia.com",
+          "outlet": "CNA",
+          "publishedAt": "2026-11-27T10:59:00.000Z"
+        }
+      ],
+      "place": "MARSEILLE",
+      "region": "europe",
+      "outlets": [
+        "France 24",
+        "AFP"
+      ],
+      "section": "FOOTBALL",
+      "summary": "Five in hospital after Levski Sofia and Marseille fans clash.",
+      "headline": "Fan violence: UEFA and police open inquiries",
+      "publishedAt": "2026-11-27T20:15:56.051Z",
+      "illustration": {
+        "alt": "Fan violence: UEFA and police open inquiries",
+        "width": 1200,
+        "credit": "CNA",
+        "height": 676,
+        "sha256": "51a0aef13b0b1b727a24537df79f04e80075e4c0c4442d8ce4789528bd9fab3a",
+        "source": "article"
+      }
+    },
+    {
+      "n": 8,
+      "geo": {
+        "lat": 11.5,
+        "lon": 26
+      },
+      "slug": "rsf-raids-kill-14-in-darfur-and-kordofan",
+      "tier": "card",
+      "tldr": {
+        "hook": "Rights group says RSF attacks killed at least 14 in East Darfur and West Kordofan.",
+        "basis": "article",
+        "points": [
+          "Death toll was 12 in East Darfur and two in West Kordofan.",
+          "Villages in Yassin locality, East Darfur, were attacked for three consecutive days.",
+          "The Sudan Human Rights Observatory urged aid groups to open safe corridors for displaced families."
+        ]
+      },
+      "check": {
+        "at": "2026-11-27T20:42:14.932Z",
+        "of": "93c42ed626c41434",
+        "verdict": "pass"
+      },
+      "links": [
+        {
+          "url": "https://www.aa.com.tr/en/middle-east/at-least-14-killed-in-rsf-attacks-on-east-darfur-west-kordofan-sudan-rights-group/4140138",
+          "via": "bing",
+          "title": "At least 14 killed in RSF attacks on East Darfur, West Kordofan: Sudan rights group",
+          "domain": "aa.com.tr",
+          "outlet": "Anadolu Agency",
+          "publishedAt": "2026-11-27T04:36:00.000Z"
+        },
+        {
+          "url": "https://en.yenisafak.com/world/at-least-14-killed-in-rsf-attacks-on-sudans-east-darfur-west-kordofan-3726065",
+          "via": "bing",
+          "title": "At least 14 killed in RSF attacks on Sudan's East Darfur, West Kordofan",
+          "domain": "en.yenisafak.com",
+          "outlet": "en.yenisafak",
+          "publishedAt": "2026-11-27T11:02:01.000Z"
+        }
+      ],
+      "place": "EAST DARFUR",
+      "region": "africa",
+      "outlets": [
+        "Sudan rights group",
+        "MEMO"
+      ],
+      "section": "WAR",
+      "summary": "Rights group says villages were attacked over three days.",
+      "headline": "RSF raids kill 14 in Darfur and Kordofan",
+      "publishedAt": "2026-11-27T20:15:56.051Z",
+      "illustration": {
+        "alt": "RSF raids kill 14 in Darfur and Kordofan",
+        "width": 1200,
+        "height": 800,
+        "sha256": "086a3c3bcc9537e7987e01af30dab89402bcc3c632635b02a25e0a35fa1103d1",
+        "source": "generated"
+      }
+    },
+    {
+      "n": 9,
+      "geo": {
+        "lat": 49.3,
+        "lon": 8.65
+      },
+      "slug": "sap-weighs-10-000-job-cuts-in-ai-push",
+      "tier": "card",
+      "tldr": {
+        "hook": "Bloomberg: SAP weighs at least 10,000 job cuts, about 9% of workforce, in AI push.",
+        "basis": "article",
+        "points": [
+          "Final headcount has not been decided; numbers could shift after talks with labor representatives.",
+          "All departments were asked to assess efficiency, with product, engineering and sales in focus.",
+          "SAP declined to comment on layoff speculation."
+        ]
+      },
+      "check": {
+        "at": "2026-11-27T20:42:14.932Z",
+        "of": "29745861e212e497",
+        "verdict": "pass"
+      },
+      "links": [
+        {
+          "url": "https://www.newspointapp.com/english/education/sap-weighs-10000-job-cuts-in-ai-push-what-to-know-newstopical/articleshow/14504820551572bb78e934c142feb4647eec2a6c",
+          "via": "bing",
+          "title": "SAP weighs 10,000 job cuts in AI push: What to know",
+          "domain": "newspointapp.com",
+          "mirror": "https://www.msn.com/en-in/money/technology/sap-weighs-10-000-job-cuts-in-ai-push-what-to-know/ar-AA2imQBr",
+          "outlet": "Newspoint",
+          "publishedAt": "2026-11-27T05:50:02.000Z"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
+          "via": "bing",
+          "title": "German software firm SAP is reportedly cutting at least 10,000 jobs in AI push",
+          "domain": "cnbc.com",
+          "outlet": "CNBC",
+          "publishedAt": "2026-11-26T22:36:00.000Z"
+        },
+        {
+          "url": "https://ozarab.media/sap-weighs-10000-job-cuts-in-ai-reshaping/",
+          "via": "bing",
+          "title": "SAP Weighs 10,000 Job Cuts in AI Reshaping",
+          "domain": "ozarab.media",
+          "outlet": "ozarab.media",
+          "publishedAt": "2026-11-27T07:00:27.000Z"
+        }
+      ],
+      "place": "WALDORF",
+      "region": "europe",
+      "outlets": [
+        "Bloomberg",
+        "CNBC"
+      ],
+      "section": "BUSINESS",
+      "summary": "Germany's software giant restructures, Bloomberg reports.",
+      "headline": "SAP weighs 10,000+ job cuts in AI push",
+      "publishedAt": "2026-11-27T20:15:56.051Z",
+      "illustration": {
+        "alt": "SAP weighs 10,000+ job cuts in AI push",
+        "width": 1093,
+        "credit": "Yahoo Finance",
+        "height": 675,
+        "sha256": "83a33dc2015a84f749d166877792bf85ac3cc942581cc4cd02e534d6fe0f5a97",
+        "source": "article"
+      }
+    },
+    {
+      "n": 10,
+      "geo": {
+        "lat": 38,
+        "lon": 127
+      },
+      "slug": "seoul-returns-six-north-koreans-found-adrift",
+      "tier": "card",
+      "check": {
+        "at": "2026-11-27T20:19:59.356Z",
+        "of": "c29c1e5bc4cf08f7",
+        "verdict": "pass"
+      },
+      "links": [
+        {
+          "org": "afp",
+          "url": "https://www.freemalaysiatoday.com/category/world/2026/11/27/seoul-repatriates-six-north-koreans-found-on-drifting-fishing-boat",
+          "via": "bing",
+          "title": "Seoul repatriates six North Koreans found on drifting fishing boat",
+          "domain": "freemalaysiatoday.com",
+          "mirror": "https://www.msn.com/en-my/news/other/seoul-repatriates-six-north-koreans-found-on-drifting-fishing-boat/ar-AA2ikPed",
+          "outlet": "Free Malaysia Today",
+          "publishedAt": "2026-11-26T22:52:00.000Z"
+        },
+        {
+          "url": "https://www.arise.tv/drifting-fishing-boat-leads-to-return-of-six-north-koreans-from-south-korea/",
+          "via": "bing",
+          "title": "Drifting Fishing Boat Leads To Return Of Six North Koreans From South Korea",
+          "domain": "arise.tv",
+          "outlet": "Arise News",
+          "publishedAt": "2026-11-27T00:43:00.000Z"
+        },
+        {
+          "url": "https://www.rozanaspokesman.com/news/world/271126/seoul-sends-six-north-koreans-home-allows-one-to-stay-after-sea-rescu.html",
+          "via": "bing",
+          "title": "Seoul Sends Six North Koreans Home, Allows One to Stay After Sea Rescue",
+          "domain": "rozanaspokesman.com",
+          "outlet": "Rozana Spokesman",
+          "publishedAt": "2026-11-27T07:02:00.000Z"
+        }
+      ],
+      "place": "OFF KOREA",
+      "region": "asia",
+      "outlets": [
+        "Japan Times",
+        "Yonhap"
+      ],
+      "section": "KOREAS",
+      "summary": "Fishermen on a drifting boat chose to return, Seoul says.",
+      "headline": "Seoul returns six North Koreans found adrift",
+      "publishedAt": "2026-11-27T20:15:56.051Z",
+      "illustration": {
+        "alt": "Seoul returns six North Koreans found adrift",
+        "width": 1200,
+        "credit": "Free Malaysia Today on MSN",
+        "height": 750,
+        "sha256": "4d251b0b3c4e9cc771c7a0d6c53c2baf87a65528fff0045d8b8e21a18d0fe952",
+        "source": "article"
+      }
+    },
+    {
+      "n": 11,
+      "geo": {
+        "lat": 9.9252,
+        "lon": 78.1198
+      },
+      "slug": "top-court-orders-lamp-lit-on-disputed-hill",
+      "tier": "card",
+      "check": {
+        "at": "2026-11-27T20:19:59.356Z",
+        "of": "606f0c56fa015ec6",
+        "verdict": "partial"
+      },
+      "links": [
+        {
+          "url": "https://www.hindustantimes.com/india-news/sc-observes-brazen-violation-of-tamil-nadu-deepathoon-order-says-time-to-deal-with-iron-hand-101795767767260.html?utm_source=microsoft-ht",
+          "via": "bing",
+          "title": "SC orders lighting of lamp atop disputed 'Deepathoon' tomorrow, issues contempt notice to top Tamil Nadu officials",
+          "domain": "hindustantimes.com",
+          "mirror": "https://www.msn.com/en-in/news/India/sc-orders-lighting-of-lamp-atop-disputed-deepathoon-tomorrow-issues-contempt-notice-to-top-tamil-nadu-officials/ar-AA2ilAX9",
+          "outlet": "Hindustan Times",
+          "publishedAt": "2026-11-27T01:30:38.000Z"
+        }
+      ],
+      "place": "MADURAI",
+      "region": "asia",
+      "outlets": [
+        "Punjab Kesari",
+        "Vartha Bharati"
+      ],
+      "section": "COURTS",
+      "summary": "Temple trustees suspended; Modi hails Thiruparankundram order.",
+      "headline": "Top court orders lamp lit on disputed hill",
+      "publishedAt": "2026-11-27T20:15:56.051Z",
+      "illustration": {
+        "alt": "Top court orders lamp lit on disputed hill",
+        "width": 1200,
+        "height": 800,
+        "sha256": "dd694b12cad525e61e6b198cbb02cf2ffaad61babd68c2a00b219e5e62562d15",
+        "source": "generated"
+      }
+    },
+    {
+      "n": 12,
+      "geo": {
+        "lat": 40.4168,
+        "lon": -3.7038
+      },
+      "slug": "spains-campaign-ends-before-sundays-vote",
+      "tier": "card",
+      "tldr": {
+        "hook": "Spain votes on Sunday with final polls putting the PP ahead of Sanchez's Socialists.",
+        "basis": "article",
+        "points": [
+          "Polls put the People's Party first, with Vox as its likely partner; the Socialists trail.",
+          "Sanchez held a final rally in Madrid; Feijoo was in Seville and Abascal in Valencia.",
+          "Polls cannot be published in the five days before the vote, so no survey covers the last week."
+        ]
+      },
+      "check": {
+        "at": "2026-11-27T20:42:27.995Z",
+        "of": "2f0967680bb8d52b",
+        "verdict": "fail"
+      },
+      "links": [
+        {
+          "url": "https://www.riotimesonline.com/spain-election-29-november-2026-polls-markets/",
+          "via": "bing",
+          "title": "Spain Votes Sunday, Polls Close 2pm Eastern",
+          "domain": "riotimesonline.com",
+          "outlet": "The Rio Times",
+          "publishedAt": "2026-11-26T06:11:00.000Z"
+        },
+        {
+          "url": "https://www.france24.com/en/europe/20261127-sanchez-makes-last-bid-to-beat-the-right-ahead-of-spanish-vote",
+          "via": "bing",
+          "title": "Spain’s Pedro makes final campaign fight to beat the right ahead of crunch vote",
+          "domain": "france24.com",
+          "mirror": "https://www.msn.com/en-gb/news/other/spain-s-pedro-makes-final-campaign-fight-to-beat-the-right-ahead-of-crunch-vote/ar-AA2in57D",
+          "outlet": "France 24",
+          "publishedAt": "2026-11-27T06:17:05.000Z"
+        },
+        {
+          "url": "https://www.straitstimes.com/world/europe/spains-sanchez-insists-he-will-defy-polls-as-election-campaign-wraps-up",
+          "via": "bing",
+          "title": "Spain's Sanchez insists he will defy polls as election campaign wraps up",
+          "domain": "straitstimes.com",
+          "outlet": "Straits Times",
+          "publishedAt": "2026-11-27T11:42:00.000Z"
+        }
+      ],
+      "place": "MADRID",
+      "region": "europe",
+      "outlets": [
+        "Reuters",
+        "Politico",
+        "POL"
+      ],
+      "section": "ELECTION",
+      "summary": "Sánchez vows to defy polls; PP 29.5%, Socialists 27.2%.",
+      "headline": "Spain's campaign ends before Sunday's vote",
+      "publishedAt": "2026-11-27T20:15:56.051Z",
+      "illustration": {
+        "alt": "Spain's campaign ends before Sunday's vote",
+        "width": 1200,
+        "credit": "The Rio Times",
+        "height": 752,
+        "sha256": "580a46e319377a03a393f8a2319f50fcb66c59dedda0f70cc16cc27be053c473",
+        "source": "article"
+      }
+    },
+    {
+      "n": 13,
+      "geo": {
+        "lat": 25.2854,
+        "lon": 51.531
+      },
+      "slug": "antonelli-fastest-in-qatar-gp-practice",
+      "tier": "card",
+      "tldr": {
+        "hook": "Kimi Antonelli led George Russell in both of Friday's Qatar GP practice sessions.",
+        "basis": "article",
+        "points": [
+          "Antonelli's 1:23.077 in Practice Two was just over a tenth clear of Russell, with Norris third",
+          "Two red flags cut the Mercedes drivers' soft-tyre runs; their leading times came on mediums",
+          "Pirelli set a 27-lap tyre limit for Sunday's race, making it a two-stop race"
+        ]
+      },
+      "check": {
+        "at": "2026-11-27T20:42:27.995Z",
+        "of": "a75502bc7682ac88",
+        "verdict": "fail"
+      },
+      "links": [
+        {
+          "url": "https://www.skysports.com/f1/news/13617140/qatar-gp-kimi-antonelli-completes-friday-practice-double-as-mercedes-dominate-despite-red-flag-interruptions",
+          "via": "bing",
+          "title": "Qatar GP: Kimi Antonelli completes Friday practice double as Mercedes dominate despite red-flag interruptions",
+          "domain": "skysports.com",
+          "outlet": "Sky Sports",
+          "publishedAt": "2026-11-27T10:32:00.000Z"
+        },
+        {
+          "url": "https://www.straitstimes.com/sport/formula-one/antonelli-fastest-as-mercedes-one-two-in-first-qatar-gp-practice",
+          "via": "bing",
+          "title": "Antonelli fastest as Mercedes one-two in first Qatar GP practice",
+          "domain": "straitstimes.com",
+          "outlet": "Straits Times",
+          "publishedAt": "2026-11-27T15:07:00.000Z"
+        },
+        {
+          "url": "https://www.canberratimes.com.au/story/9399774/antonelli-lights-the-way-in-opening-qatar-gp-practices/",
+          "via": "bing",
+          "title": "Antonelli lights the way in opening Qatar GP practices",
+          "domain": "canberratimes.com.au",
+          "outlet": "The Canberra Times",
+          "publishedAt": "2026-11-27T19:39:07.000Z"
+        }
+      ],
+      "place": "LUSAIL, QATAR",
+      "region": "middle-east",
+      "outlets": [
+        "Sky Sports",
+        "Formula 1"
+      ],
+      "section": "F1",
+      "summary": "Mercedes driver held a second clear of George Russell.",
+      "headline": "Antonelli fastest in Qatar GP practice",
+      "publishedAt": "2026-11-27T20:15:56.051Z",
+      "illustration": {
+        "alt": "Antonelli fastest in Qatar GP practice",
+        "width": 1200,
+        "credit": "Sky Sports",
+        "height": 665,
+        "sha256": "25d375f9abe0c8fd60b007fc785b09b9f3e605ce47098e36b6256d7548fff0c0",
+        "source": "article"
+      }
+    },
+    {
+      "n": 14,
+      "geo": {
+        "lat": 40.7128,
+        "lon": -74.006
+      },
+      "slug": "gold-lifts-off-a-15-month-low",
+      "tier": "brief",
+      "tldr": {
+        "hook": "Gold rose 2.7% to $3,663.52 an ounce, rebounding from its lowest since August 2025.",
+        "basis": "article",
+        "points": [
+          "Silver gained 6.5% to $44.18; platinum rose 5.3% and palladium 4.5%",
+          "Expectations of Fed rate rises in December and early 2027 continue to weigh on bullion",
+          "China's net gold imports through Hong Kong rose 1.6% in October, the highest since April"
+        ]
+      },
+      "check": {
+        "at": "2026-11-27T20:42:27.995Z",
+        "of": "70db204270c48a23",
+        "verdict": "fail"
+      },
+      "links": [
+        {
+          "url": "https://profit.pakistantoday.com.pk/2026/11/27/gold-rebounds-from-one-year-low-as-easing-ai-concerns-lift-precious-metals",
+          "via": "bing",
+          "title": "Gold rebounds from one-year low as easing AI concerns lift precious metals",
+          "domain": "profit.pakistantoday.com.pk",
+          "outlet": "Profit by Pakistan Today",
+          "publishedAt": "2026-11-27T00:55:00.000Z"
+        }
+      ],
+      "place": "New York",
+      "region": "americas",
+      "outlets": [
+        "CNBC"
+      ],
+      "summary": "New York · about $3,591/oz · CNBC",
+      "headline": "Gold lifts off a 15-month low",
+      "publishedAt": "2026-11-27T20:15:56.051Z",
+      "illustration": {
+        "alt": "Gold lifts off a 15-month low",
+        "width": 1200,
+        "credit": "Profit by Pakistan Today",
+        "height": 675,
+        "sha256": "40fe297ab1e937c48ffb118c65815f10f559259f5b37969a26ce19d100a624b7",
+        "source": "article"
+      }
+    },
+    {
+      "n": 15,
+      "geo": {
+        "lat": 40.7128,
+        "lon": -74.006
+      },
+      "slug": "us-10-year-yield-near-4-91",
+      "tier": "brief",
+      "tldr": {
+        "hook": "The US 10-year Treasury yield sits near 4.91% in New York.",
+        "basis": "sources",
+        "points": [
+          "Payrolls figures are due next week."
+        ]
+      },
+      "links": [
+        {
+          "url": "https://news.google.com/search?q=US%2010-year%20yield%20near%204.91%25",
+          "via": "search",
+          "domain": "news.google.com",
+          "outlet": "News search"
+        }
+      ],
+      "place": "New York",
+      "region": "americas",
+      "outlets": [
+        "CNBC"
+      ],
+      "summary": "New York · payrolls next week · CNBC",
+      "headline": "US 10-year yield near 4.91%",
+      "publishedAt": "2026-11-27T20:15:56.051Z",
+      "illustration": {
+        "alt": "US 10-year yield near 4.91%",
+        "width": 1200,
+        "height": 800,
+        "sha256": "61bdf9992b32dd0d1b664299d673bc6409e8ea80762cf1db6ada1bf897526f9d",
+        "source": "generated"
+      }
+    },
+    {
+      "n": 16,
+      "geo": {
+        "lat": 40.7128,
+        "lon": -74.006
+      },
+      "slug": "spacex-shares-jump-over-4",
+      "tier": "brief",
+      "tldr": {
+        "hook": "SpaceX shares rose over 4%, with the company valued at $1.4tn.",
+        "basis": "sources",
+        "points": [
+          "The move puts SpaceX at a $1.4tn valuation.",
+          "The report came from New York, via Reuters."
+        ]
+      },
+      "check": {
+        "at": "2026-11-28T01:20:45.720Z",
+        "of": "f6231d467e424418",
+        "verdict": "unread"
+      },
+      "links": [
+        {
+          "url": "https://www.barrons.com/articles/spacex-stock-ai-rally-113e9386",
+          "via": "bing",
+          "title": "SpaceX Stock Jumps Thanks to AI Rally. Why It Should Be Rising Even More.",
+          "domain": "barrons.com",
+          "outlet": "Barron's",
+          "publishedAt": "2026-11-27T04:18:00.000Z"
+        }
+      ],
+      "place": "New York",
+      "region": "americas",
+      "outlets": [
+        "Reuters"
+      ],
+      "summary": "New York · $1.4tn valuation · Reuters",
+      "headline": "SpaceX shares jump over 4%",
+      "publishedAt": "2026-11-27T20:15:56.051Z",
+      "illustration": {
+        "alt": "SpaceX shares jump over 4%",
+        "width": 1200,
+        "credit": "Martin Cid Magazine",
+        "height": 801,
+        "sha256": "909b4a1aa1e60f597865d62fcb7f605ba0c84daf24e015ecc266aab7767f5822",
+        "source": "article"
+      }
+    },
+    {
+      "n": 17,
+      "geo": {
+        "lat": -15.7939,
+        "lon": -47.8828
+      },
+      "slug": "brazil-keeps-ex-br-chief-jailed",
+      "tier": "brief",
+      "tldr": {
+        "hook": "Brazil's top court kept a former BR chief in jail and extended a probe.",
+        "basis": "sources",
+        "points": [
+          "The STF extended the probe by 60 days.",
+          "The decision was reported from Brasília."
+        ]
+      },
+      "links": [
+        {
+          "url": "https://news.google.com/search?q=Brazil%20keeps%20ex-BR%20chief%20jailed",
+          "via": "search",
+          "domain": "news.google.com",
+          "outlet": "News search"
+        }
+      ],
+      "place": "Brasília",
+      "region": "americas",
+      "outlets": [
+        "STF"
+      ],
+      "summary": "Brasília · probe extended 60 days · STF",
+      "headline": "Brazil keeps ex-BR chief jailed",
+      "publishedAt": "2026-11-27T20:15:56.051Z",
+      "illustration": {
+        "alt": "Brazil keeps ex-BR chief jailed",
+        "width": 1200,
+        "height": 800,
+        "sha256": "b6398d31c66303ededde763f69ac7374d9ee861354800374a6219762eb919215",
+        "source": "generated"
+      }
+    },
+    {
+      "n": 18,
+      "geo": {
+        "lat": -22.8832,
+        "lon": -43.1036
+      },
+      "slug": "lula-no-cuts-to-benefits-for-poor",
+      "tier": "brief",
+      "tldr": {
+        "hook": "Lula said he will not cut benefits for poor people.",
+        "basis": "sources",
+        "points": [
+          "He made the remark in a speech to students in Niterói, Rio Times reported."
+        ]
+      },
+      "links": [
+        {
+          "url": "https://news.google.com/search?q=Lula%3A%20no%20cuts%20to%20benefits%20for%20poor",
+          "via": "search",
+          "domain": "news.google.com",
+          "outlet": "News search"
+        }
+      ],
+      "place": "Niterói",
+      "region": "americas",
+      "outlets": [
+        "Rio Times"
+      ],
+      "summary": "Niterói · speech to students · Rio Times",
+      "headline": "Lula: no cuts to benefits for poor",
+      "publishedAt": "2026-11-27T20:15:56.051Z",
+      "illustration": {
+        "alt": "Lula: no cuts to benefits for poor",
+        "width": 1200,
+        "height": 800,
+        "sha256": "338bbffadc35e7734af6250bb7b447d900914cefd4c1208ed8b705dad24e1688",
+        "source": "generated"
+      }
+    },
+    {
+      "n": 19,
+      "geo": {
+        "lat": 51.5074,
+        "lon": -0.1278
+      },
+      "slug": "ftse-100-closes-up-0-77",
+      "tier": "brief",
+      "check": {
+        "at": "2026-11-28T00:24:03.526Z",
+        "of": "ac977f22ef9ebeb8",
+        "verdict": "partial"
+      },
+      "links": [
+        {
+          "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/ftse-100-rises-0-77-in-friday-trading-as-miners-lead/70562115",
+          "via": "serper",
+          "title": "FTSE 100 Rises 0.77% in Friday Trading as Miners Lead",
+          "domain": "ad-hoc-news.de",
+          "outlet": "ad-hoc-news.de"
+        }
+      ],
+      "place": "London",
+      "region": "europe",
+      "outlets": [
+        "Investing.com"
+      ],
+      "summary": "London · Investing.com",
+      "headline": "FTSE 100 closes up 0.77%",
+      "publishedAt": "2026-11-27T20:15:56.051Z",
+      "illustration": {
+        "alt": "FTSE 100 closes up 0.77%",
+        "width": 1200,
+        "credit": "ad-hoc-news.de",
+        "height": 675,
+        "sha256": "bc3a1befdbcdc7c172981131c37569898903f29443be4c3694fc20440f4ea9b7",
+        "source": "article"
+      }
+    },
+    {
+      "n": 20,
+      "geo": {
+        "lat": 41.9028,
+        "lon": 12.4964
+      },
+      "slug": "meloni-eu-far-from-budget-deal",
+      "tier": "brief",
+      "tldr": {
+        "hook": "Meloni said EU leaders are far from a deal on the bloc's nearly €1.6 trillion budget.",
+        "basis": "article",
+        "points": [
+          "The proposal is nearly €1.6 trillion ($1.75 trillion) for 2028 to 2034.",
+          "Italy says it would pay more and get less, with a gap of around €3 billion over seven years.",
+          "Meloni said Italy will sign only when conditions reflecting national interests are guaranteed."
+        ]
+      },
+      "check": {
+        "at": "2026-11-27T20:51:30.682Z",
+        "of": "53d92eea91f95255",
+        "verdict": "fail"
+      },
+      "links": [
+        {
+          "url": "https://www.devdiscourse.com/article/international/4012604-eu-far-from-deal-on-blocs-budget-italy-pm-meloni-says",
+          "via": "bing",
+          "title": "EU far from deal on bloc's budget, Italy PM Meloni says",
+          "domain": "devdiscourse.com",
+          "outlet": "Devdiscourse",
+          "publishedAt": "2026-11-26T03:11:00.000Z"
+        },
+        {
+          "org": "anadolu",
+          "url": "https://www.anews.com.tr/europe/2026/11/27/eu-light-years-away-from-solution-italian-premier-says-refusing-to-sign-budget-deal",
+          "via": "bing",
+          "title": "EU 'light years away from solution,' Italian premier says, refusing to sign budget deal",
+          "domain": "anews.com.tr",
+          "outlet": "anews",
+          "publishedAt": "2026-11-27T09:16:49.000Z"
+        }
+      ],
+      "place": "Rome",
+      "region": "europe",
+      "outlets": [
+        "Reuters"
+      ],
+      "summary": "Rome · €1.6 trillion plan · Reuters",
+      "headline": "Meloni: EU 'far' from budget deal",
+      "publishedAt": "2026-11-27T20:15:56.051Z",
+      "illustration": {
+        "alt": "Meloni: EU 'far' from budget deal",
+        "width": 1200,
+        "credit": "Euronews on MSN",
+        "height": 675,
+        "sha256": "670f5a6baeb7aa1d0b92b75a342a48dcbfc2f82b6a5bf2144ed4eb675b9be52a",
+        "source": "article"
+      }
+    },
+    {
+      "n": 21,
+      "geo": {
+        "lat": 50.4501,
+        "lon": 30.5234
+      },
+      "slug": "zelenskyy-rebukes-my-friend-putin",
+      "tier": "brief",
+      "tldr": {
+        "hook": "Zelenskyy called Trump's friend remark on Putin strange, saying Putin is an aggressor.",
+        "basis": "article",
+        "points": [
+          "Zelenskyy likened Trump's remark to calling Hitler a friend during World War II.",
+          "Trump said he wants to make a deal and calling Putin not a friend would keep the same problem.",
+          "Zelenskyy said paid-for Patriot missiles are not being delivered and Starlink is faulty."
+        ]
+      },
+      "check": {
+        "at": "2026-11-27T20:51:50.367Z",
+        "of": "11d80c65e1c6ab40",
+        "verdict": "pass"
+      },
+      "links": [
+        {
+          "url": "https://apnews.com/article/russia-ukraine-war-zelenskyy-trump-putin-d891149b4cbd6521b83096a32bd5e53d",
+          "via": "bing",
+          "title": "Zelenskyy urges US to pressure Putin and questions Trump’s reference to Putin as a ‘friend’",
+          "domain": "apnews.com",
+          "outlet": "Associated Press News",
+          "publishedAt": "2026-11-27T03:21:00.000Z"
+        },
+        {
+          "url": "https://www.nydailynews.com/2026/11/27/zelenskyy-takes-shot-at-trump-for-calling-putin-my-friend/",
+          "via": "bing",
+          "title": "Zelenskyy takes shot at Trump for calling Putin ‘my friend’",
+          "domain": "nydailynews.com",
+          "outlet": "New York Daily News",
+          "publishedAt": "2026-11-27T07:52:00.000Z"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/zelenskyy-trump-calling-putin-friend-like-hitler-viewed-friend-wwii/",
+          "via": "bing",
+          "title": "Zelenskyy likens Trump calling Putin \"my friend\" to Hitler being viewed as friend during World War II",
+          "domain": "cbsnews.com",
+          "outlet": "CBS News",
+          "publishedAt": "2026-11-27T07:32:00.000Z"
+        }
+      ],
+      "place": "Kyiv",
+      "region": "europe",
+      "outlets": [
+        "Reuters"
+      ],
+      "summary": "Kyiv · Trump on Putin · Reuters",
+      "headline": "Zelenskyy rebukes 'my friend' Putin",
+      "publishedAt": "2026-11-27T20:15:56.051Z",
+      "illustration": {
+        "alt": "Zelenskyy rebukes 'my friend' Putin",
+        "width": 1200,
+        "credit": "New York Daily News",
+        "height": 717,
+        "sha256": "e34a01732096e70a7be7cb61c19a450804939ea29a600e6dccf0913e8cdac79b",
+        "source": "article"
+      }
+    },
+    {
+      "n": 22,
+      "geo": {
+        "lat": 39.9334,
+        "lon": 32.8597
+      },
+      "slug": "turkey-summons-georgias-envoy",
+      "tier": "brief",
+      "tldr": {
+        "hook": "Turkey summoned Georgia's ambassador after police clashed with Besiktas fans in Batumi.",
+        "basis": "article",
+        "points": [
+          "16 Turkish fans were detained and released Friday; Georgia said three officers were injured.",
+          "Georgia denied police used force over pro-Palestinian flags and banners at the match.",
+          "UEFA launched a probe; Turkey demanded an investigation into disproportionate force."
+        ]
+      },
+      "check": {
+        "at": "2026-11-27T20:51:50.367Z",
+        "of": "3a0b6af828aef6e8",
+        "verdict": "fail"
+      },
+      "links": [
+        {
+          "url": "https://www.al-monitor.com/originals/2026/11/turkey-summons-georgia-envoy-over-clashes-besiktas-match-against-israeli-club",
+          "via": "bing",
+          "title": "Turkey summons Georgia envoy over clashes at Besiktas match against Israeli club",
+          "domain": "al-monitor.com",
+          "outlet": "Al-Monitor",
+          "publishedAt": "2026-11-27T06:51:00.000Z"
+        },
+        {
+          "url": "https://www.france24.com/en/sport/20261127-turkey-summons-georgian-envoy-after-football-fans-pro-palestine-protest-sparks-clashes",
+          "via": "bing",
+          "title": "Turkey summons Georgian envoy after football fans' pro-Palestine protest sparks clashes",
+          "domain": "france24.com",
+          "mirror": "https://uk.sports.yahoo.com/news/turkey-summons-georgian-envoy-football-163729861.html",
+          "outlet": "France 24",
+          "publishedAt": "2026-11-27T00:37:00.000Z"
+        }
+      ],
+      "place": "Ankara",
+      "region": "middle-east",
+      "outlets": [
+        "Anadolu"
+      ],
+      "summary": "Ankara · drone strikes · Anadolu",
+      "headline": "Turkey summons Georgia's envoy",
+      "publishedAt": "2026-11-27T20:15:56.051Z",
+      "illustration": {
+        "alt": "Turkey summons Georgia's envoy",
+        "width": 1200,
+        "credit": "Al-Monitor",
+        "height": 628,
+        "sha256": "d89d9906600d7b456d0e2e165635002b26c91fd67eb6719ba28ce7152fabf185",
+        "source": "article"
+      }
+    },
+    {
+      "n": 23,
+      "geo": {
+        "lat": 48.8566,
+        "lon": 2.3522
+      },
+      "slug": "1-5-million-in-france-short-of-water",
+      "tier": "brief",
+      "tldr": {
+        "hook": "1.5 million people in France are short of water.",
+        "basis": "sources",
+        "points": [
+          "89,000 are under limits."
+        ]
+      },
+      "links": [
+        {
+          "url": "https://news.google.com/search?q=1.5%20million%20in%20France%20short%20of%20water",
+          "via": "search",
+          "domain": "news.google.com",
+          "outlet": "News search"
+        }
+      ],
+      "place": "Paris",
+      "region": "europe",
+      "outlets": [
+        "France 24"
+      ],
+      "summary": "Paris · 89,000 under limits · France 24",
+      "headline": "1.5 million in France short of water",
+      "publishedAt": "2026-11-27T20:15:56.051Z",
+      "illustration": {
+        "alt": "1.5 million in France short of water",
+        "width": 1200,
+        "height": 800,
+        "sha256": "52436672c3ced9b145721dffcd90015c464fdf54a605bbf0430085207e4cdf7c",
+        "source": "generated"
+      }
+    },
+    {
+      "n": 24,
+      "geo": {
+        "lat": 31.7683,
+        "lon": 35.2137
+      },
+      "slug": "eisenkot-aims-for-a-cabinet-in-8-days",
+      "tier": "brief",
+      "check": {
+        "at": "2026-11-28T01:32:53.455Z",
+        "of": "d54aab58030b9cc8",
+        "verdict": "unread"
+      },
+      "links": [
+        {
+          "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-says-he-aims-to-form-government-within-8-days-left-in-mandate/",
+          "via": "bing",
+          "title": "Eisenkot says he aims to form government within 8 days left in mandate",
+          "domain": "timesofisrael.com",
+          "outlet": "The Times of Israel",
+          "publishedAt": "2026-11-27T06:22:00.000Z"
+        }
+      ],
+      "place": "Jerusalem",
+      "region": "middle-east",
+      "outlets": [
+        "ToI"
+      ],
+      "summary": "Jerusalem · to mandate · ToI",
+      "headline": "Eisenkot aims for a cabinet in 8 days",
+      "publishedAt": "2026-11-27T20:15:56.051Z",
+      "illustration": {
+        "alt": "Eisenkot aims for a cabinet in 8 days",
+        "width": 1200,
+        "height": 800,
+        "sha256": "779307b8c6e6da19b810ec4176e522b9b07156e9777d42c343bd407b2e45a1e0",
+        "source": "generated"
+      }
+    },
+    {
+      "n": 25,
+      "geo": {
+        "lat": 33.6844,
+        "lon": 73.0479
+      },
+      "slug": "islamabad-hosts-defence-pact-talks",
+      "tier": "brief",
+      "tldr": {
+        "hook": "Pakistan hosts Saudi and Turkish officials for defence pact talks in Islamabad",
+        "basis": "article",
+        "points": [
+          "Talks focus on the Middle East, including Houthi attacks on Saudi Arabia, officials said",
+          "Turkey's Erdogan approved the three-nation agreement, completing Turkey's ratification",
+          "Three countries condemned Houthi attacks in Saudi Arabia and reaffirmed collective defence"
+        ]
+      },
+      "check": {
+        "at": "2026-11-27T21:21:08.020Z",
+        "of": "87f16ac24b56352d",
+        "verdict": "fail"
+      },
+      "links": [
+        {
+          "url": "https://timesofislamabad.com/27-11-2026/pakistan-to-host-trilateral-defence-pact-talks-after-ratification/",
+          "via": "bing",
+          "title": "Pakistan To Host Trilateral Defence Pact Talks After Ratification",
+          "domain": "timesofislamabad.com",
+          "outlet": "The Times of Islamabad",
+          "publishedAt": "2026-11-27T04:34:00.000Z"
+        },
+        {
+          "url": "https://www.irishexaminer.com/world/arid-41943261.html",
+          "via": "bing",
+          "title": "Pakistan to host talks following ratification of trilateral defence pact",
+          "domain": "irishexaminer.com",
+          "outlet": "Irish Examiner",
+          "publishedAt": "2026-11-27T11:40:00.000Z"
+        },
+        {
+          "url": "https://tribune.com.pk/story/2642643/islamabad-set-to-host-high-level-trilateral-security-meeting-today",
+          "via": "bing",
+          "title": "Pakistan, Saudi Arabia, Turkiye set for Makkah defence pact talks in Islamabad today",
+          "domain": "tribune.com.pk",
+          "outlet": "The Express Tribune",
+          "publishedAt": "2026-11-26T16:30:00.000Z"
+        }
+      ],
+      "place": "Islamabad",
+      "region": "asia",
+      "outlets": [
+        "Dawn"
+      ],
+      "summary": "Makkah alliance · Red zone shift · Dawn",
+      "headline": "Islamabad hosts defence-pact talks",
+      "publishedAt": "2026-11-27T20:15:56.051Z",
+      "illustration": {
+        "alt": "Islamabad hosts defence-pact talks",
+        "width": 1024,
+        "credit": "Associated Press News on MSN",
+        "height": 672,
+        "sha256": "23ba87f9172b264390fc9a697786343d472c5a404ec3d1131aef969580d7356e",
+        "source": "article"
+      }
+    },
+    {
+      "n": 27,
+      "geo": {
+        "lat": -33.8688,
+        "lon": 151.2093
+      },
+      "slug": "accc-warns-on-ai-made-sale-deals",
+      "tier": "brief",
+      "tldr": {
+        "hook": "Australia's ACCC warns shoppers to verify AI-made recommendations and purchases",
+        "basis": "article",
+        "points": [
+          "The ACCC says AI results can be wrong and shoppers should check prices on retailer sites",
+          "AI agents in the market include Meta's Muse, OpenAI's ChatGPT dots and Google Tasks",
+          "Consumer guarantee rights under Australian Consumer Law do not change when AI is used"
+        ]
+      },
+      "check": {
+        "at": "2026-11-27T21:11:15.320Z",
+        "of": "60f82cfcf7620a35",
+        "verdict": "fail"
+      },
+      "links": [
+        {
+          "url": "https://www.smarthouse.com.au/accc-warns-shoppers-over-ai-powered-purchases-during-black-friday-sales/",
+          "via": "bing",
+          "title": "ACCC Warns Shoppers Over AI-Powered Purchases During Black Friday Sales",
+          "domain": "smarthouse.com.au",
+          "outlet": "SmartHouse",
+          "publishedAt": "2026-11-26T18:52:00.000Z"
+        },
+        {
+          "url": "https://www.channelnews.com.au/accc-warns-shoppers-over-ai-powered-purchases-during-black-friday-sales/",
+          "via": "bing",
+          "title": "ACCC Warns Shoppers Over AI-Powered Purchases During Black Friday Sales",
+          "domain": "channelnews.com.au",
+          "outlet": "ChannelNews",
+          "publishedAt": "2026-11-27T00:38:25.000Z"
+        }
+      ],
+      "place": "Sydney",
+      "region": "oceania",
+      "outlets": [
+        "ABC"
+      ],
+      "summary": "Sydney · fake Black Friday · ABC",
+      "headline": "ACCC warns on AI-made sale deals",
+      "publishedAt": "2026-11-27T20:15:56.051Z",
+      "illustration": {
+        "alt": "ACCC warns on AI-made sale deals",
+        "width": 1200,
+        "height": 800,
+        "sha256": "562fe1f724a9e72cecd66c06486e8058b5ef67951f9c2a6867d0c2a7249885d0",
+        "source": "generated"
+      }
+    },
+    {
+      "n": 28,
+      "geo": {
+        "lat": -33.8688,
+        "lon": 151.2093
+      },
+      "slug": "hunter-rail-strike-called-off",
+      "tier": "brief",
+      "tldr": {
+        "hook": "Hunter rail strike called off; pay deal and RTBU named in the dispute",
+        "basis": "sources",
+        "points": [
+          "Sydney is the place given for the story"
+        ]
+      },
+      "links": [
+        {
+          "url": "https://news.google.com/search?q=Hunter%20rail%20strike%20called%20off",
+          "via": "search",
+          "domain": "news.google.com",
+          "outlet": "News search"
+        }
+      ],
+      "place": "Sydney",
+      "region": "oceania",
+      "outlets": [
+        "RTBU",
+        "ABC"
+      ],
+      "summary": "Sydney · pay deal · RTBU · ABC",
+      "headline": "Hunter rail strike called off",
+      "publishedAt": "2026-11-27T20:15:56.051Z",
+      "illustration": {
+        "alt": "Hunter rail strike called off",
+        "width": 1200,
+        "height": 800,
+        "sha256": "129a96071cbcd747cdc1228a293b90042f5e158d58d1864de4718d398ef867d3",
+        "source": "generated"
+      }
+    }
+  ],
+  "updatedAt": "2026-11-28T00:30:53.658Z",
+  "provenance": {
+    "model": "house model",
+    "verifiedAt": "2026-11-27T20:12:42.221Z",
+    "extractedAt": "2026-11-27T20:12:42.221Z",
+    "buildVersion": 4,
+    "artifactSha256": "c46b270f2cae2f48e11c30b79263bb0890d88203142edbcbca7ce0cfa119936a"
+  }
+}
