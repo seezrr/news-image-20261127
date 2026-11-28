@@ -12,6 +12,8 @@
 
 **Generated:** 27 November 2026
 
+**Title:** THE FRIDAY WIRE
+
 **Description:** Visual breakdown of 27 major news stories from Friday 27 November 2026, featuring a real world map with country outlines, 10 geocoded story pins, 3 lead stories, 10 story cards, 14 numbered briefs (13-26), UTC timeline, date check, how sure verification, and region color legend.
 
 **Run command:** `node makefun.mjs bundle --repo "./news-entry-20261127" --out "./transcripts-1127.tar.gz" --harness opencode --harness-version 2.2.7 --provider opencode --model big-pickle --effort default --mcp none --instructions none --system-prompt "C:\\Users\\oyin\\Desktop\\make.fun(2)\\system-prompt.txt"`
@@ -38,5 +40,5 @@
 
 ### Repository
 - **GitHub:** https://github.com/seezrr/news-image-20261127
-- **Entry PNG:** entry.png (545.7 KB, 1024×1024)
+- **Entry PNG:** entry.png (71.8 KB, 1024×1024)
 - **Transcripts:** transcripts-1127.tar.gz
