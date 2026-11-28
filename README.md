@@ -40,5 +40,5 @@
 
 ### Repository
 - **GitHub:** https://github.com/seezrr/news-image-20261127
-- **Entry PNG:** entry.png (71.8 KB, 1024×1024)
+- **Entry PNG:** entry.png (399.3 KB, 1024×1024)
 - **Transcripts:** transcripts-1127.tar.gz
